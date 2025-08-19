@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive card details form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+
+<form id="card-form">
+  <label for="card-name">Cardholder Name</label><br>
+  <input type="text" id="card-name" name="card-name" placeholder="e.g. Jane Appleseed"><br>
+  
+  <label for="card-number">Card Number</label><br>
+  <input type="text" id="card-number" name="card-number" placeholder="  e.g. 1234 5678 9123 0000"><br>
+  
+  <label for="exp-date-mm">Expiration Date MM / MM</label>
+    <label for="cvc">CVC</label><br>
+  
+  <input type="text" id="exp-date-mm" name="exp-date-mm" placeholder="MM">
+
+
+  <input type="text" id="exp-date-yy" name="exp-date-yy" placeholder="YY">
+  
+
+  <input type="text" id="cvc" name="cvc" placeholder="e.g. 123"> 
+
+</form>
+
+  <button id="submitButton" type="button" form="card-form" value="submit">Confirm</button>
+<script src="app.js" type="text/javascript"></script>
+
+
+  <!-- Completed state start -->
+
+  <p id="add">Thank you!</p>
+  We've added your card details
+  Continue
+  
+  <p id="nameDisplay"></p>
+  <p id="numberDisplay"></p>
+  <p id="expDisplayMM"></p><p id="expDisplayYY"></p>
+  <p id="cvcDisplay"></p>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
